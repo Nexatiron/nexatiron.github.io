@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Nexatiron - Silicon and Hardware Design Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B141D"/>
+      <stop offset="100%" stop-color="#101B27"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#5EEAD4" stroke-opacity="0.08"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <ellipse cx="980" cy="180" rx="260" ry="180" fill="#5EEAD4" fill-opacity="0.08"/>
+  <ellipse cx="180" cy="520" rx="220" ry="150" fill="#5EEAD4" fill-opacity="0.05"/>
+
+  <!-- decorative traces -->
+  <g stroke="url(#accent)" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M760 180h120l40 40h90v70l50 50"/>
+    <path d="M760 250h80l35 35h75v50l45 45"/>
+    <circle cx="920" cy="220" r="5" fill="#5EEAD4"/>
+    <circle cx="1010" cy="290" r="5" fill="#5EEAD4"/>
+    <circle cx="1060" cy="340" r="5" fill="#5EEAD4"/>
+  </g>
+
+  <!-- brand mark -->
+  <g transform="translate(96 150)">
+    <rect x="0" y="0" width="84" height="84" rx="14" fill="#12202B" stroke="#5EEAD4" stroke-opacity="0.35"/>
+    <g transform="translate(18 20) scale(2)">
+      <path d="M4 4h4l8 10.5V4h4v16h-4L8 9.5V20H4V4z" fill="#EDF3F8" opacity="0.95"/>
+      <path d="M9 4h2.2L20 15.2V20h-2.2L9 8.8V4z" fill="#5EEAD4" opacity="0.95"/>
+    </g>
+  </g>
+
+  <!-- text -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="210" y="205" fill="#EDF3F8" font-size="72" font-weight="700" letter-spacing="-1">Nexatiron</text>
+    <text x="96" y="300" fill="#BFD0DE" font-size="38" font-weight="500">Silicon &amp; Hardware Design Studio</text>
+    <text x="96" y="365" fill="#8FA2B4" font-size="26">RTL Design  •  Verification  •  FPGA Prototyping  •  PCB Design</text>
+
+    <g filter="url(#glow)">
+      <line x1="96" y1="420" x2="360" y2="420" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text x="96" y="470" fill="#7FA9A2" font-size="22" letter-spacing="2">NEXATIRON.GITHUB.IO</text>
+  </g>
+</svg>
