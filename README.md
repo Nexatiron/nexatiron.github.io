@@ -25,7 +25,6 @@ One-page company website for **Nexatiron** — Silicon & Hardware Design Studio.
 
 ## Customize before publishing
 
-- Update project card links with real repository/demo URLs.
 - If you get a custom domain, add it in GitHub Pages settings and configure DNS.
 
 ## Contact

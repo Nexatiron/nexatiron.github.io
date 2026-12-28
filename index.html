@@ -240,8 +240,8 @@
       <div class="container">
         <div class="section-head section-head-centered">
           <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span><span>Portfolio</span><span class="eyebrow-line" aria-hidden="true"></span></p>
-          <h2 id="projects-heading">Selected work &amp; <span class="text-accent">active builds</span></h2>
-          <p class="section-lead">A snapshot of the kind of digital design and hardware projects we build. More demos and repositories are added as projects ship.</p>
+          <h2 id="projects-heading">Selected work &amp; <span class="text-accent">open-source builds</span></h2>
+          <p class="section-lead">A snapshot of recent digital design and hardware projects we have built. Each one includes open-source RTL code and self-checking testbenches.</p>
         </div>
 
         <div class="projects-grid">
@@ -250,16 +250,16 @@
               <div class="project-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="14" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M9 9h2v6H9V9zm4 0h2v6h-2V9z" fill="currentColor" opacity="0.7"/></svg>
               </div>
-              <span class="project-status status-progress">In Progress</span>
+              <span class="project-status status-done">Completed</span>
             </div>
             <h3>RISC-V RV32I Core</h3>
-            <p>A 32-bit RISC-V core designed for FPGA prototyping and verification, built with a clean, modular RTL structure.</p>
+            <p>A 32-bit RISC-V CPU core with a small SoC and an FPGA demo for the Basys3 board. A testbench checks 148 instructions across all RV32I classes.</p>
             <div class="project-meta">
               <span class="meta-label">Tools</span>
-              <p class="meta-value">SystemVerilog, Vivado</p>
+              <p class="meta-value">Verilog, Icarus Verilog, Verilator, Vivado</p>
             </div>
             <div class="project-footer">
-              <a class="project-link" href="https://github.com/nexatiron" target="_blank" rel="noopener noreferrer" aria-label="View Nexatiron on GitHub (opens in new tab)">
+              <a class="project-link" href="https://github.com/Nexatiron/RISC-V-RV32I-Core-FPGA-Demo" target="_blank" rel="noopener noreferrer" aria-label="View RISC-V RV32I Core on GitHub (opens in new tab)">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
                 <span>View on GitHub</span>
               </a>
@@ -271,16 +271,37 @@
               <div class="project-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 7h6v4H4V7zm10 0h6v4h-6V7zM9 15h6v4H9v-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 9h4M12 11v4M7 11v2a2 2 0 002 2m8-4v2a2 2 0 01-2 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </div>
-              <span class="project-status status-progress">In Progress</span>
+              <span class="project-status status-done">Completed</span>
             </div>
             <h3>AXI4-Lite Peripheral IP</h3>
-            <p>Register-based peripheral with an AXI4-Lite interface and a verification testbench for easy SoC integration.</p>
+            <p>A GPIO and timer peripheral with an AXI4-Lite interface and a self-checking testbench. 856 checks pass with zero protocol errors.</p>
             <div class="project-meta">
               <span class="meta-label">Tools</span>
-              <p class="meta-value">SystemVerilog, Questa / Vivado</p>
+              <p class="meta-value">SystemVerilog, Verilator, Yosys, Questa / Vivado</p>
             </div>
             <div class="project-footer">
-              <a class="project-link" href="https://github.com/nexatiron" target="_blank" rel="noopener noreferrer" aria-label="View Nexatiron on GitHub (opens in new tab)">
+              <a class="project-link" href="https://github.com/Nexatiron/AXI4-Lite-Peripheral-Testbench" target="_blank" rel="noopener noreferrer" aria-label="View AXI4-Lite Peripheral IP on GitHub (opens in new tab)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 8h6l3 4-3 4H3M21 8h-6l-3 4 3 4h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="project-status status-done">Completed</span>
+            </div>
+            <h3>SPI Master/Slave IP</h3>
+            <p>A configurable full-duplex SPI master and slave in all four SPI modes, with self-checking testbenches. 268 test frames pass on Icarus Verilog and Verilator.</p>
+            <div class="project-meta">
+              <span class="meta-label">Tools</span>
+              <p class="meta-value">Verilog, Icarus Verilog, Verilator</p>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/Nexatiron/SPI-Master-Slave-IP-Verification" target="_blank" rel="noopener noreferrer" aria-label="View SPI Master/Slave IP on GitHub (opens in new tab)">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
                 <span>View on GitHub</span>
               </a>
@@ -290,7 +311,7 @@
 
         <p class="projects-note">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px; margin-right:6px;"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          New project links and demos are added as they go live.
+          More projects and demos are added as they ship.
         </p>
       </div>
     </section>
